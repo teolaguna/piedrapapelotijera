@@ -19,3 +19,8 @@ Historial de versiones del software (formato basado en Keep a Changelog).
 ### Notas
 - Modalidad individual (no P.I.A. grupal): se desarrolla el juego tal cual lo provisto en la Actividad 7.
 - Compilación verificada con `g++ -std=c++11 src/main.cpp -o src/piedrapapelotijera.exe`.
+
+## [v1.0.0] — 2026-11-27
+
+### Cambiado
+- se cambia el informe de la actividad
